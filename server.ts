@@ -6,9 +6,9 @@ import cookieParser from "cookie-parser"
 import mongoose from "mongoose"
 import dotenv from "dotenv"
 dotenv.config()
-import databaseConnection from "./app/config/db.config.js"
-import {router as authRoute} from "./app/routes/auth.route.js"
-import {router as userRoute} from "./app/routes/user.route.js"
+import databaseConnection from "./app/config/db.config.ts"
+import {router as authRoute} from "./app/routes/auth.route.ts"
+import {router as userRoute} from "./app/routes/user.route.ts"
 
 // Middlewares
 app.use(cookieParser())
